@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Foundation Avenir — Civic Space: WhatsApp-based incident reporting + data validation + predictive analytics + polling platform."
+    />
+    <title>Fondation Avenir — Civic Space Digital System</title>
+    <link rel="stylesheet" href="./site/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <div class="brand">
+          <div class="brand__mark" aria-hidden="true">FA</div>
+          <div class="brand__text">
+            <div class="brand__title">Fondation Avenir</div>
+            <div class="brand__subtitle">PBF Civic Space — Digital System</div>
+          </div>
+        </div>
+        <nav class="nav" aria-label="Primary">
+          <a href="#overview">Overview</a>
+          <a href="#requirements">Proposal requirements</a>
+          <a href="#solutions">Solutions</a>
+          <a href="#costs">Costs</a>
+          <a href="#plan">Delivery plan</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero__inner">
+          <div class="hero__copy">
+            <p class="eyebrow">Project SB-028076 • Haiti • 2026</p>
+            <h1>WhatsApp reporting + secure analytics + predictive risk + polling</h1>
+            <p class="lead">
+              This system is not “only WhatsApp automation.” It is a complete digital workflow that enables youth
+              to report incidents (anonymous or named), routes cases to the right services, validates data, and powers
+              dashboards and predictive analytics—plus a web polling platform with OTP authentication.
+            </p>
+            <div class="hero__cta">
+              <a class="button button--primary" href="#solutions">Compare the two solutions</a>
+              <a class="button button--ghost" href="#plan">See the implementation plan</a>
+            </div>
+            <p class="note">
+              Source documents in this repository: <code>resources/annexes ABC Fondation Avenir.pdf</code> and
+              <code>resources/Plan_Implementation.txt</code>.
+            </p>
+          </div>
+
+          <div class="hero__card" role="region" aria-label="Quick summary">
+            <div class="kpi-grid">
+              <div class="kpi">
+                <div class="kpi__label">Core channel</div>
+                <div class="kpi__value">WhatsApp</div>
+              </div>
+              <div class="kpi">
+                <div class="kpi__label">Languages</div>
+                <div class="kpi__value">FR + HT</div>
+              </div>
+              <div class="kpi">
+                <div class="kpi__label">Dashboards</div>
+                <div class="kpi__value">Power BI</div>
+              </div>
+              <div class="kpi">
+                <div class="kpi__label">Analytics</div>
+                <div class="kpi__value">Predictive risk</div>
+              </div>
+              <div class="kpi">
+                <div class="kpi__label">Extra module</div>
+                <div class="kpi__value">Polling (OTP)</div>
+              </div>
+              <div class="kpi">
+                <div class="kpi__label">Delivery</div>
+                <div class="kpi__value">~6 months</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="overview" class="section">
+        <div class="container">
+          <div class="section__head">
+            <h2>Overview</h2>
+            <p>
+              The proposal describes a multidimensional approach: a WhatsApp reporting chatbot, secure data
+              centralization, validation workflows, Power BI dashboards with heatmaps, predictive analytics, and a
+              separate responsive web polling platform with OTP authentication.
+            </p>
+          </div>
+
+          <div class="grid-3">
+            <article class="panel">
+              <h3>1) Reporting via WhatsApp</h3>
+              <ul class="checklist">
+                <li>Consent-first flow with a clear privacy notice</li>
+                <li>Anonymous or named reporting</li>
+                <li>Structured report fields (type, location, date, context, evidence)</li>
+                <li>Stop keyword (<code>STOP</code>) to exit at any time</li>
+              </ul>
+            </article>
+            <article class="panel">
+              <h3>2) Validation + dashboards</h3>
+              <ul class="checklist">
+                <li>Team validation (dedupe, completeness, quality rules)</li>
+                <li>Power BI dashboard: heatmaps, trends, processing time KPIs</li>
+                <li>Gender-disaggregated indicators built into the model</li>
+              </ul>
+            </article>
+            <article class="panel">
+              <h3>3) Predictive + polling</h3>
+              <ul class="checklist">
+                <li>Risk scoring: hotspots, tension spikes, recurring themes</li>
+                <li>Inputs: chatbot data + social signals + field surveys</li>
+                <li>Polling platform: OTP auth + real-time analytics</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="requirements" class="section section--alt">
+        <div class="container">
+          <div class="section__head">
+            <h2>Proposal requirements (what the system must do)</h2>
+            <p>
+              These requirements are distilled from Annex A and the Implementation Plan. They drive both solution
+              options.
+            </p>
+          </div>
+
+          <div class="grid-2">
+            <article class="panel">
+              <h3>Chatbot capabilities</h3>
+              <ul class="bullets">
+                <li>Bilingual flows (French + Haitian Creole)</li>
+                <li>Consent options and safe handling of minors</li>
+                <li>Anonymity option + opt-out keyword (<code>STOP</code>)</li>
+                <li>Evidence handling (photos/audio/docs)</li>
+                <li>Referral routing to police/NGOs/legal/psychosocial hotlines</li>
+              </ul>
+            </article>
+
+            <article class="panel">
+              <h3>Data + analytics capabilities</h3>
+              <ul class="bullets">
+                <li>Secure centralized database (explicitly: Azure or encrypted on-premise)</li>
+                <li>Validation & filtering workflow before analytics</li>
+                <li>Power BI dashboard: heatmaps, KPIs, trends, time-to-resolution</li>
+                <li>Predictive models for hotspots and tension spikes</li>
+                <li>Auditability (who changed what, when) and retention rules</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="callout">
+            <div class="callout__title">Important operational constraint</div>
+            <div class="callout__body">
+              WhatsApp Business API access can take time to validate (the plan suggests 2–3 weeks). Both solutions
+              start this process immediately and optionally keep an SMS fallback ready.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="solutions" class="section">
+        <div class="container">
+          <div class="section__head">
+            <h2>Two solution options</h2>
+            <p>
+              Both options implement the same functional requirements. The main difference is where services run and
+              how much infrastructure you manage yourself.
+            </p>
+          </div>
+
+          <div class="solution-grid">
+            <article class="solution solution--azure" aria-label="Azure-based solution">
+              <div class="solution__tag">Solution A</div>
+              <h3>Azure-based (managed services)</h3>
+              <p class="muted">
+                Best when you want strong security primitives, easier scaling, and less operational burden.
+              </p>
+
+              <div class="stack">
+                <div class="stack__title">Reference architecture</div>
+                <ul class="bullets">
+                  <li><strong>WhatsApp</strong>: Meta Cloud API (or BSP like Twilio/Infobip)</li>
+                  <li><strong>Bot/API</strong>: Azure Functions or Azure Container Apps</li>
+                  <li><strong>Secrets</strong>: Azure Key Vault</li>
+                  <li><strong>Database</strong>: Azure PostgreSQL / Azure SQL</li>
+                  <li><strong>Evidence files</strong>: Azure Blob Storage</li>
+                  <li><strong>Validation UI</strong>: Web app with role-based access</li>
+                  <li><strong>Dashboards</strong>: Power BI</li>
+                  <li><strong>Predictive</strong>: Azure ML (or scheduled Python jobs)</li>
+                  <li><strong>Polling</strong>: App Service / Static Web Apps + Functions + OTP provider</li>
+                </ul>
+              </div>
+
+              <div class="pill-row">
+                <span class="pill">Lower ops effort</span>
+                <span class="pill">Easier scale</span>
+                <span class="pill">Good auditability</span>
+              </div>
+            </article>
+
+            <article class="solution solution--oss" aria-label="Non-Azure solution">
+              <div class="solution__tag">Solution B</div>
+              <h3>Non-Azure (encrypted VPS / on-prem)</h3>
+              <p class="muted">
+                Best when you want lower baseline cost and full control, and you can manage security/patching.
+              </p>
+
+              <div class="stack">
+                <div class="stack__title">Reference architecture</div>
+                <ul class="bullets">
+                  <li><strong>WhatsApp</strong>: Meta Cloud API (or BSP like Twilio/Infobip)</li>
+                  <li><strong>Bot/API</strong>: Dockerized services on VPS or on-prem server</li>
+                  <li><strong>Database</strong>: PostgreSQL (encrypted disk, strict roles)</li>
+                  <li><strong>Evidence</strong>: encrypted filesystem or MinIO</li>
+                  <li><strong>Validation UI</strong>: Web app with RBAC</li>
+                  <li><strong>Dashboards</strong>: Power BI via On-prem Data Gateway (or open-source BI if approved)</li>
+                  <li><strong>Predictive</strong>: Python jobs + scheduler</li>
+                  <li><strong>Polling</strong>: web app + OTP provider</li>
+                </ul>
+              </div>
+
+              <div class="pill-row">
+                <span class="pill">Lower baseline cost</span>
+                <span class="pill">More control</span>
+                <span class="pill">More ops responsibility</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="costs" class="section section--alt">
+        <div class="container">
+          <div class="section__head">
+            <h2>Estimated monthly costs (ranges)</h2>
+            <p>
+              These are rough ranges because WhatsApp conversation fees, OTP volume, and the number of dashboard
+              viewers change costs significantly. We list the cost drivers clearly so the estimate can be refined.
+            </p>
+          </div>
+
+          <div class="grid-2">
+            <article class="panel">
+              <h3>Solution A (Azure)</h3>
+              <ul class="cost-list">
+                <li><span>WhatsApp conversation fees</span><strong>$50 – $800+</strong></li>
+                <li><span>Azure hosting (API + DB + storage + logging)</span><strong>$150 – $900</strong></li>
+                <li><span>Power BI licenses</span><strong>$10 – $15 / user</strong></li>
+                <li><span>OTP (SMS/email)</span><strong>$20 – $400</strong></li>
+              </ul>
+              <div class="total">
+                <div class="total__label">Typical total (lean MVP)</div>
+                <div class="total__value">$250 – $1,700 / month</div>
+              </div>
+            </article>
+
+            <article class="panel">
+              <h3>Solution B (Non-Azure)</h3>
+              <ul class="cost-list">
+                <li><span>WhatsApp conversation fees</span><strong>$50 – $800+</strong></li>
+                <li><span>VPS/on-prem hosting + backups</span><strong>$40 – $200</strong></li>
+                <li><span>Power BI licenses</span><strong>$10 – $15 / user</strong></li>
+                <li><span>OTP (SMS/email)</span><strong>$20 – $400</strong></li>
+              </ul>
+              <div class="total">
+                <div class="total__label">Typical total (lean MVP)</div>
+                <div class="total__value">$120 – $1,400 / month</div>
+              </div>
+            </article>
+          </div>
+
+          <details class="details">
+            <summary>What changes these numbers the most?</summary>
+            <div class="details__body">
+              <ul class="bullets">
+                <li><strong>WhatsApp volume</strong>: conversation-based pricing (country + category)</li>
+                <li><strong>OTP volume</strong>: SMS costs can rise quickly depending on routing</li>
+                <li><strong>Power BI audience</strong>: Pro per user vs Premium capacity</li>
+                <li><strong>Evidence uploads</strong>: storage + bandwidth</li>
+                <li><strong>Security posture</strong>: private networking, SIEM, retention, backups</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section id="plan" class="section">
+        <div class="container">
+          <div class="section__head">
+            <h2>Development & implementation plan (aligned to the proposal)</h2>
+            <p>
+              The proposal plan describes 5 phases. The technical tasks below match those phases and produce
+              measurable outputs (chatbot live, data flowing, dashboards, predictive scoring, transfer).
+            </p>
+          </div>
+
+          <ol class="timeline">
+            <li class="timeline__item">
+              <div class="timeline__title">Pre-start (Weeks 1–2): governance + safety</div>
+              <ul class="bullets">
+                <li>Define KPIs with HCDH, data retention, and role-based access model</li>
+                <li>Finalize bilingual privacy notice + consent flows (FR/HT)</li>
+                <li>Referral directory + escalation rules (police/NGO/legal/psychosocial)</li>
+                <li>Start Meta WhatsApp Business API approval immediately</li>
+              </ul>
+            </li>
+
+            <li class="timeline__item">
+              <div class="timeline__title">Phase 1 (Weeks 3–6): WhatsApp chatbot</div>
+              <ul class="bullets">
+                <li>Build conversational flows + structured forms + evidence capture</li>
+                <li>Anonymous/named mode + STOP keyword</li>
+                <li>Pilot with 10–15 testers; iterate Creole phrasing</li>
+              </ul>
+            </li>
+
+            <li class="timeline__item">
+              <div class="timeline__title">Phase 2 (Weeks 5–10): database + Power BI + predictive</div>
+              <ul class="bullets">
+                <li>Secure centralized database + encrypted evidence storage</li>
+                <li>Validation workflow (dedupe, completeness, quality checks)</li>
+                <li>Power BI model + heatmaps + KPIs + gender breakdown</li>
+                <li>Baseline predictive scoring (hotspots + spikes), then iterate</li>
+              </ul>
+            </li>
+
+            <li class="timeline__item">
+              <div class="timeline__title">Phase 3 (Weeks 9–18): rollout + iteration</div>
+              <ul class="bullets">
+                <li>Monitor adoption + weekly metrics</li>
+                <li>Improve triage rules, anti-abuse controls, and referral success tracking</li>
+                <li>Operationalize incident handling: playbooks + escalation</li>
+              </ul>
+            </li>
+
+            <li class="timeline__item">
+              <div class="timeline__title">Phase 4 (Weeks 14–16): hackathon</div>
+              <ul class="bullets">
+                <li>Provide sanitized datasets + clear problem statements</li>
+                <li>Document best prototypes for future scale-up</li>
+              </ul>
+            </li>
+
+            <li class="timeline__item">
+              <div class="timeline__title">Phase 5 (Weeks 20–24): transfer + sustainability</div>
+              <ul class="bullets">
+                <li>Training for administrators, runbooks, and data governance handover</li>
+                <li>Final reporting outputs: KPIs, predictive insights, qualitative interviews</li>
+              </ul>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section section--alt">
+        <div class="container">
+          <div class="section__head">
+            <h2>Next: make this estimate precise</h2>
+            <p>To tighten cost ranges, confirm these three inputs:</p>
+          </div>
+          <div class="grid-3">
+            <article class="panel">
+              <h3>WhatsApp volume</h3>
+              <p class="muted">Approx conversations per month (e.g., 1k / 5k / 10k).</p>
+            </article>
+            <article class="panel">
+              <h3>Dashboard viewers</h3>
+              <p class="muted">How many people need to access Power BI dashboards?</p>
+            </article>
+            <article class="panel">
+              <h3>OTP volume</h3>
+              <p class="muted">How many OTP sends per month (SMS vs email)?</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div>
+          <div class="footer__title">Civic Space Digital System</div>
+          <div class="footer__sub">Fondation Avenir • 2026</div>
+        </div>
+        <div class="footer__right">
+          <span class="footer__hint">Open locally:</span>
+          <code>index.html</code>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
